@@ -1,0 +1,8 @@
+{
+  "name": "UtilityHub: 100+ Tools in One 11",
+  "description": "A comprehensive React-based web application providing over 100 useful tools for text processing, image manipulation, calculations, development, and more. All tools are organized into a clean, searchable interface with light and dark mode support.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
